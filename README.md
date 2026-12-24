@@ -1,5 +1,7 @@
 <div align="center">
 
+<img src="docs/banner.svg" width="100%" alt="Mancave. A walkable neon garage in your browser.">
+
 # 🏎️ Mancave
 
 **A walkable neon garage that doubles as my taste profile.**
