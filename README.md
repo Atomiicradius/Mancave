@@ -20,6 +20,8 @@
 
 Walk around in first person, swap the car on the platform, pull a record off the wall, or sit down to a game of chess. It runs in the browser, on desktop and on phones.
 
+**[Try it now](https://mancave-tan.vercel.app)** (beta, still in development)
+
 </div>
 
 <img src="docs/screenshots/car-swap.gif" width="100%" alt="A white sports car lifts out through the garage ceiling while the next one rises from the floor">
@@ -113,7 +115,7 @@ flowchart LR
 | Music and album covers | 🟡 **Placeholders.** Six synthesized loops and generated covers for now |
 | Portfolio link on the computer | 🟡 **Planned.** It points to a placeholder address |
 | Model credits | 🟡 **In progress.** Several authors and licences still need to be recorded |
-| Live site | 🟡 **Planned** |
+| [Live site](https://mancave-tan.vercel.app) | 🟡 **Beta** |
 
 ---
 
